@@ -11,7 +11,7 @@ workspaces. When the `in-parallel-work` skill is installed, use it to report dis
 ## Find context
 
 - For open-ended catch-ups, call `brief_me` across accessible workspaces. Narrow it when the user names a workspace.
-- For a specific question, call `search_knowledge` directly; it searches meetings, observations and plans together.
+- For a specific question, call `search` directly; it searches meetings, findings and pages together.
 - Use an existing record ID or In Parallel URL with its `get_*` tool; no workspace lookup is needed. The server checks the link’s environment.
 - Search before creating decisions, action items, risks, open questions, goals or wiki pages. Update an existing record that covers the subject: `update_*` for observations, `edit_wiki_page` for wiki pages.
 
