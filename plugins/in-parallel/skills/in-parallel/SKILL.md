@@ -1,6 +1,6 @@
 ---
 name: in-parallel
-description: Reads team context and records findings in In Parallel. Use for workspace catch-ups, meetings, decisions, risks, action items, goals, team wiki questions, reusable findings or In Parallel links.
+description: Reads team context and records findings in In Parallel. Use for workspace catch-ups, meetings, decisions, risks, action items, questions about a team's pages, reusable findings or In Parallel links.
 ---
 
 # Working with In Parallel
@@ -13,7 +13,7 @@ workspaces. When the `in-parallel-work` skill is installed, use it to report dis
 - For open-ended catch-ups, call `brief_me` across accessible workspaces. Narrow it when the user names a workspace.
 - For a specific question, call `search` directly; it searches meetings, findings and pages together.
 - Use an existing record ID or In Parallel URL with its `get_*` tool; no workspace lookup is needed. The server checks the link’s environment.
-- Search before creating decisions, action items, risks, open questions, goals or wiki pages. Update an existing record that covers the subject: `update_*` for observations, `edit_wiki_page` for wiki pages.
+- Search before creating decisions, action items, risks, open questions or pages. Update an existing record that covers the subject: `update_findings` for findings, `edit_wiki_page` for pages.
 
 ## Record findings
 
@@ -24,8 +24,8 @@ extends beyond it, show the proposed content and ask once before publishing.
 matters. Let the server choose the record kind. Capture new findings, constraints,
 decisions and risks; progress updates belong in the work journal, not in captures.
 
-Offer to save team-facing summaries, specifications and write-ups in the workspace
-wiki. Respect a destination the user already requested.
+Offer to save team-facing summaries, specifications and write-ups as workspace
+pages. Respect a destination the user already requested.
 
 Return record `web_url` links to the user. Use a record’s canonical URL as the
 subject when reporting work on it.
